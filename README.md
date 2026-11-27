@@ -1,7 +1,7 @@
 <p align="center">
   <!-- [FILL IN] Optional banner image / logo. Replace the href and src below, or delete this block. -->
   <a href="https://github.com/timbhiggins/Atmo_WM">
-    <img src="figures/Fig2.png" alt="Atmo_WM" width="640">
+    <img src="figures/Fig3.png" alt="Atmo_WM" width="640">
   </a>
 </p>
 
