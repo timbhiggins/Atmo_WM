@@ -25,7 +25,7 @@ from wb2_config import (
     CACHE_DIR, GRID_LAT, GRID_LON, SEQ_LEN, FORECAST_PATHS, NORMAL_TEST,
     channel_spec,
 )
-from Fig3_part1 import (make_open_violation, OPEN, precip_codec,
+from Fig3 import (make_open_violation, OPEN, precip_codec,
                           moisture_channels, precip_channel)
 from diagnostics_wb2 import (
     load_model, infer_level_set, Denormaliser, chan_index, diagnose_frame,

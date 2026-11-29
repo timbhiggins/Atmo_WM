@@ -48,7 +48,7 @@ import wb2_config as C
 from wb2_config import (
     CACHE_DIR, GRID_LAT, GRID_LON, SEQ_LEN, NORMAL_TEST, DEG2M,
 )
-from phys_jepa_wb2 import PhysJEPAGlobal, patchify, unpatchify
+from train import PhysJEPAGlobal, patchify, unpatchify
 
 
 # ─────────────────────────────────────────────────────────────────────────────
