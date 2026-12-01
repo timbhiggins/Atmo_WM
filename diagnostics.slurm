@@ -46,11 +46,14 @@ export WB2_CACHE=/scratch/hay3fm/wb2_cache      # add to ~/.bashrc and the SLURM
 #    --level_set full_precip --n_pairs 1460
 #python Fig5.py --ckpt wb2_precip_best.pt --level_set full_precip --n_boot 1460 --fdr
 
-for A in 8 16 32; do for F in 1 0.5 0.25 0.1; do
-  python Fig6_8_part1.py --ckpt wb2_precip_best.pt --level_set full_precip \
-    --models hres graphcast_hres_init --leads 48 72 96 120 144 168 192 216 240 \
-    --violations rotate_wind --mode both --geo_angle $A --geo_fraction $F
-done; done
+#for A in 8 16 32; do for F in 1 0.5 0.25 0.1; do
+#  python Fig6_8_part1.py --ckpt wb2_precip_best.pt --level_set full_precip \
+#    --models hres graphcast_hres_init --leads 48 72 96 120 144 168 192 216 240 \
+#    --violations rotate_wind --mode both --geo_angle $A --geo_fraction $F
+#done; done
+
+#run part 2 on run_cpu.slurm
+
 
 #for D in 4 8 16; do
 #  python crossmodel_wb2.py --ckpt wb2_precip_best.pt --level_set full_precip \
